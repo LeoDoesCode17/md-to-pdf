@@ -21,7 +21,7 @@ A small Python tool that converts a Markdown file into a styled A4 PDF. It rende
 # Dependencies setup in Debian Linux
 python3 -m venv .venv
 source .venv/bin/activate
-pip install markdown-it-py playwright
+pip install -r requirements.txt
 playwright install chromium
 ```
 
