@@ -1,0 +1,4 @@
+greenlet==3.5.6
+markdown-it-py==4.3.0
+mdurl==0.1.2
+playwright==1.65.3
